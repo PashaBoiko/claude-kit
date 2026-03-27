@@ -1,0 +1,7 @@
+{
+  "serverName": "sequential-thinking",
+  "config": {
+    "command": "npx",
+    "args": ["-y", "@modelcontextprotocol/server-sequential-thinking"]
+  }
+}

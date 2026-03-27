@@ -1,0 +1,96 @@
+version: "1.0"
+items:
+  # Skills
+  - name: typescript-best-practices
+    type: skill
+    description: "TypeScript conventions, strict typing, and modern patterns"
+    tags: [typescript, conventions]
+    compatible-with: [typescript, javascript]
+    version: "0.1.0"
+    path: skills/typescript-best-practices
+    scope: project
+
+  - name: react-best-practices
+    type: skill
+    description: "React patterns, hooks, performance, and accessibility"
+    tags: [react, frontend, typescript]
+    compatible-with: [typescript, javascript]
+    dependencies: [typescript-best-practices]
+    version: "0.1.0"
+    path: skills/react-best-practices
+    scope: project
+
+  # Agents
+  - name: debugger
+    type: agent
+    description: "Expert debugging agent for troubleshooting code issues"
+    tags: [debugging, troubleshooting]
+    compatible-with: ["*"]
+    version: "0.1.0"
+    path: agents/debugger.md
+    scope: both
+
+  - name: unit-test-writer
+    type: agent
+    description: "Agent specialized in writing comprehensive unit tests"
+    tags: [testing, quality]
+    compatible-with: ["*"]
+    version: "0.1.0"
+    path: agents/unit-test-writer.md
+    scope: both
+
+  - name: code-reviewer
+    type: agent
+    description: "Thorough code review agent with security awareness"
+    tags: [review, quality, security]
+    compatible-with: ["*"]
+    version: "0.1.0"
+    path: agents/code-reviewer.md
+    scope: both
+
+  # MCP Servers
+  - name: context7
+    type: mcp
+    description: "Up-to-date library documentation and code examples"
+    tags: [docs, libraries]
+    compatible-with: ["*"]
+    version: "0.1.0"
+    path: mcp/context7.json
+    scope: both
+
+  - name: sequential-thinking
+    type: mcp
+    description: "Enhanced reasoning through sequential thought chains"
+    tags: [reasoning, thinking]
+    compatible-with: ["*"]
+    version: "0.1.0"
+    path: mcp/sequential-thinking.json
+    scope: both
+
+  # Commands
+  - name: test-all
+    type: command
+    description: "Run all project tests and analyze failures"
+    tags: [testing, workflow]
+    compatible-with: ["*"]
+    version: "0.1.0"
+    path: commands/test-all.md
+    scope: project
+
+  - name: review
+    type: command
+    description: "Review current changes for quality and issues"
+    tags: [review, workflow]
+    compatible-with: ["*"]
+    version: "0.1.0"
+    path: commands/review.md
+    scope: project
+
+  - name: docs
+    type: command
+    description: "Generate documentation for the codebase"
+    tags: [docs, workflow]
+    compatible-with: ["*"]
+    version: "0.1.0"
+    path: commands/docs.md
+    scope: project
